@@ -16,4 +16,3 @@ Depuis la racine du projet, lance cette commande dans un terminal.
 mvn spring-boot:run
 ```
 
-La base `study_demo` est créée au premier lancement si le compte MySQL en a les droits.
